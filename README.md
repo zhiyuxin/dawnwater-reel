@@ -1,6 +1,8 @@
 # Dawnwater Reel
 
 [![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/zhiyuxin/dawnwater-reel/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/zhiyuxin/dawnwater-reel/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 An original, complete fishing game that plays offline in a desktop browser
 from its own static files. Built by an AI agent for make.fun's
